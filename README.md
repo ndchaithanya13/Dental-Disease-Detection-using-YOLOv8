@@ -142,7 +142,8 @@ The trained model is expected to:
 
 The YOLOv8 model successfully identified and localized multiple dental diseases from the dental image dataset.
 
-![](Aspose.Words.64832611-6667-4b82-8832-b10bbcea9bba.001.png)
+<img width="706" height="481" alt="image" src="https://github.com/user-attachments/assets/6e574e4e-610f-40c7-83e1-f3134554833b" />
+
 
 ![](Aspose.Words.64832611-6667-4b82-8832-b10bbcea9bba.002.png)
 
