@@ -145,30 +145,36 @@ The YOLOv8 model successfully identified and localized multiple dental diseases 
 <img width="706" height="481" alt="image" src="https://github.com/user-attachments/assets/6e574e4e-610f-40c7-83e1-f3134554833b" />
 
 
-![](Aspose.Words.64832611-6667-4b82-8832-b10bbcea9bba.002.png)
+<img width="676" height="445" alt="image" src="https://github.com/user-attachments/assets/5950c134-5eff-4ed5-a130-3c2363d73813" />
 
-![](Aspose.Words.64832611-6667-4b82-8832-b10bbcea9bba.003.png)
 
-![](Aspose.Words.64832611-6667-4b82-8832-b10bbcea9bba.004.png)
+<img width="713" height="473" alt="image" src="https://github.com/user-attachments/assets/4d6b180f-a1df-4db5-adde-66bd7885dbac" />
 
-![](Aspose.Words.64832611-6667-4b82-8832-b10bbcea9bba.005.png)
 
-![](Aspose.Words.64832611-6667-4b82-8832-b10bbcea9bba.006.png)
+<img width="739" height="498" alt="image" src="https://github.com/user-attachments/assets/efdfc42a-7b00-494f-8648-89adca6a842d" />
 
-![](Aspose.Words.64832611-6667-4b82-8832-b10bbcea9bba.007.png)
 
-![](Aspose.Words.64832611-6667-4b82-8832-b10bbcea9bba.008.png)
+<img width="714" height="531" alt="image" src="https://github.com/user-attachments/assets/1aae99b9-aa25-4efb-a751-453f5ea8c94c" />
+
+
+<img width="737" height="550" alt="image" src="https://github.com/user-attachments/assets/8bed2e81-db56-49e6-9914-65da4f37666d" />
+
+
+<img width="725" height="728" alt="image" src="https://github.com/user-attachments/assets/9137d306-6efa-42f6-941c-17f028fbf18b" />
+
+
+<img width="783" height="390" alt="image" src="https://github.com/user-attachments/assets/cd93984f-9703-460b-980f-3059583f6e14" />
+
 
 **Training batch** 
 
-![](Aspose.Words.64832611-6667-4b82-8832-b10bbcea9bba.009.png)
-
-
+<img width="768" height="763" alt="image" src="https://github.com/user-attachments/assets/ad529631-de57-4ca4-885e-ba0864dee611" />
 
 
 **Validation batch:**
 
-![](Aspose.Words.64832611-6667-4b82-8832-b10bbcea9bba.010.png)
+<img width="825" height="443" alt="image" src="https://github.com/user-attachments/assets/6a5f1cf5-6bd3-4e55-8e3d-193f8f72984c" />
+
 
 **Future Improvements**
 
